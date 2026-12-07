@@ -1,6 +1,6 @@
 /* Single source of truth for the portfolio shown across the website. */
 window.playablesData = [
-  { title: "Bounty Hunters", thumb: "optimized-thumbnails/playables/bounty-hunters-fumb.jpg", src: "playables/bounty-hunters-fumb/index.html", engine: "Unity", note: "Fumb Games" },
+  { title: "Bounty Hunters", thumb: "optimized-thumbnails/playables/bounty-hunters-fumb.jpg", src: "playables/bounty-hunters-fumb/index.html", engine: "Cocos", note: "Fumb Games" },
   { title: "4X Strategy Game Playable", thumb: "optimized-thumbnails/playables/4x-strategy-empire.jpg", src: "playables/4x-strategy-game-playable/index.html", engine: "Cocos", note: "???????" },
   { title: "World Solitaire", thumb: "optimized-thumbnails/playables/wordscapes-solitaire-tripledot.jpg", src: "playables/WordScapesSolitaire/index.html", engine: "Cocos", note: "Tripple Dot" },
   { title: "Blocks of Bitcoin DuckHook Playable", thumb: "optimized-thumbnails/playables/duckhook-blocks.jpg", src: "playables/blocks-of-bitcoin-duckhook/index.html", engine: "Luna", note: "Blocks of Bitcoin" },
