@@ -87,8 +87,17 @@
 .arcade-home .featured-details .active-player-title {font-size:clamp(2rem,3vw,3.7rem);line-height:.95;text-transform:uppercase;}
 .arcade-home .featured-details p {font-size:.82rem;line-height:1.6;color:#becbc8;}
 .arcade-home .featured-tags span {border-radius:2px;background:rgba(220,255,69,.09);border-color:rgba(220,255,69,.3);color:#e9ffbd;font-size:.59rem;letter-spacing:.1em;}
-.arcade-home .featured-showcase .player-column {max-width:290px;}
-.arcade-home .active-player-wrapper {border:2px solid rgba(220,255,69,.5) !important;border-radius:7px !important;background:#000 !important;box-shadow:0 22px 40px rgba(0,0,0,.35) !important;}
+.arcade-home .featured-showcase .player-column {max-width:260px;}
+.arcade-home .featured-showcase .active-player-wrapper {
+  width:min(100%,250px);
+  aspect-ratio:9/16;
+  padding:8px;
+  border:8px solid #111923 !important;
+  border-radius:30px !important;
+  background:#05070a !important;
+  box-shadow:0 22px 40px rgba(0,0,0,.45), inset 0 0 0 1px rgba(255,255,255,.12) !important;
+}
+.arcade-home .featured-showcase .active-player-wrapper iframe {border-radius:20px;}
 .arcade-home .featured-quick-grid {gap:16px;margin:0;}
 .arcade-home .featured-quick-card {grid-template-columns:105px minmax(0,1fr);gap:15px;min-height:170px;height:auto;padding:10px;border:1px solid rgba(255,255,255,.15);border-radius:5px;background:#111c20;box-shadow:none;transition:transform .25s ease,border-color .25s ease;}
 .arcade-home .featured-quick-card:hover {transform:translateY(-5px);border-color:var(--lime)}
