@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 700">
+<defs>
+ <linearGradient id="sea" x2=".4" y2="1"><stop stop-color="#57e4ef"/><stop offset="1" stop-color="#2976d7"/></linearGradient>
+ <pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse"><path d="M0 54V0H54" fill="none" stroke="white" stroke-opacity=".25" stroke-width="3"/></pattern>
+ <path id="land" d="M-30 275L60 246 75 178 153 155 160 105 242 70 236 0H-30ZM420 160L337 204 295 192 235 255 210 330 134 372 128 440 211 502 200 590 290 720H420ZM-20 450L64 512 87 629 0 724H-20Z"/>
+</defs>
+<path fill="url(#sea)" d="M0 0h390v700H0z"/><path fill="url(#grid)" d="M0 0h390v700H0z"/>
+<g stroke-linejoin="round" stroke-width="10"><use href="#land" y="11" stroke="#27968b" fill="#27968b"/><use href="#land" stroke="#e4faad" fill="#86d770"/></g>
+<path d="M-20 110C380 170 -180 430 198 396S207 560 400 600" stroke="white" stroke-width="8" stroke-dasharray="14 12" stroke-linecap="round" fill="none"/>
+<ellipse cx="198" cy="396" rx="55" ry="17" fill="#14495d" opacity=".35"/>
+<path d="M198 393Q99 294 111 234A89 89 0 0 1 285 234Q298 294 198 393Z" fill="#ff5459" stroke="white" stroke-width="11"/>
+<circle cx="198" cy="250" r="36" fill="#fff"/>
+</svg>
