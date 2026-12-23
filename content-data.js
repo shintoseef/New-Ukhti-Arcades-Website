@@ -5,6 +5,7 @@ window.playablesData = [
   { title: "Cashfactory", thumb: "optimized-thumbnails/playables/cash-factory.jpg", src: "playables/CashFactory/index.html", engine: "Cocos", note: "Fumb Games" },
   { title: "4X Strategy Game Playable", thumb: "optimized-thumbnails/playables/4x-strategy-empire.jpg", src: "playables/4x-strategy-game-playable/index.html", engine: "Cocos", note: "???????" },
   { title: "World Solitaire", thumb: "optimized-thumbnails/playables/wordscapes-solitaire-tripledot.jpg", src: "playables/WordScapesSolitaire/index.html", engine: "Cocos", note: "Tripple Dot" },
+  { title: "Drag to Upgrade", thumb: "optimized-thumbnails/playables/drag-to-upgrade.jpg", src: "playables/DragToUpgrade/index.html", engine: "Luna", note: "Bitcoin Empire - Fumb Games" },
   { title: "Blocks of Bitcoin DuckHook Playable", thumb: "optimized-thumbnails/playables/duckhook-blocks.jpg", src: "playables/blocks-of-bitcoin-duckhook/index.html", engine: "Luna", note: "Blocks of Bitcoin" },
   { title: "Arrow Puzzle And Earn!", thumb: "optimized-thumbnails/playables/arrow-puzzle-earn.jpg", src: "playables/arrow-puzzle-and-earn/index.html", engine: "Cocos", note: "Arrow Earn And Cash" },
   { title: "Bitcoin Miner V1", thumb: "optimized-thumbnails/playables/28.jpg", src: "playables/BitcoinMinerV2/index.html", engine: "Cocos", note: "Bitcoin Miner - Fumb Games" },
